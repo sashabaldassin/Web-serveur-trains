@@ -1,0 +1,321 @@
+body{
+  background-color: #f1e9e9;
+  color: white;
+}
+
+header{
+  color: white;
+  background-color: #050349;
+  padding: 1%;
+  text-align: center;
+}
+
+footer{
+  color: white;
+  background-color: #6A645A;
+  padding: 5%;
+  text-align: center; /*On centre le texte au milieu*/
+  margin-top: 4%;
+}
+
+p {
+  color : black;
+  font-size: 130%;
+}
+
+/*Ici, la balise h3 correspond aux éléments gras de l'accueil*/
+ul li h3 {
+  font-weight: bold;
+  color: black;
+  font-size: 150%;
+}
+
+h1, h2{
+  text-align: center;
+  font-size: 300%;
+  margin-bottom: 3%;
+  margin-top: 5%;
+}
+
+h1:not(header h1), h2{
+  color: black;
+}
+
+table {
+  font-family: arial, sans-serif;
+  border-collapse: collapse; /*Il n'y a qu'un trait, les deux fusionnent*/
+  border: 4px solid black;
+  width: 90%;
+  font-size: 150%;
+  margin: 3% auto;
+}
+
+
+td, th {
+  padding: 1%;
+  color: black;
+  text-align: center;
+  vertical-align: middle;
+}
+
+/*On colorie d'une couleur différente une ligne sur deux*/
+tr:nth-child(even) {
+  background-color: #f3ba7a;
+}
+
+tr:nth-child(odd) {
+  background-color: #efdcc7;
+}
+
+table input {
+  font-size: 100%;
+  text-align: center;
+}
+
+
+a{
+  color: #625f5f;
+  font-size: 100%;
+}
+
+/*Le lien change de couleur quand on passe dessus avec la souris*/
+a:hover{
+  color: #000000;
+}
+
+a:not(table a):not(nav a) {
+  color: black;
+  display: inline-block;
+  text-align: center;
+  font-size: 200%;
+  line-height: 2;
+  width: 100%;
+  border: 1px rgb(0,0,0) solid;
+  text-decoration: none;
+}
+
+/*Le lien change de couleur quand on passe dessus avec la souris*/
+a:not(table a):not(nav a):hover {
+  color: #0c089d;
+  border: 1px rgb(8, 59, 161) solid;
+}
+
+nav {
+  text-align: center;
+  margin-top: 2%;
+  font-size: 130%;
+  backgound-color : #6A645A;
+}
+
+nav ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  display: flex; /*On aligne horizontalement les éléments du nav*/
+}
+
+nav ul li {
+  flex: 1;
+  margin-left: 3%; /*Ne pas coller le premier élément à gauche et centrer le tout*/
+}
+
+/*Lien dans une liste du nav*/
+nav ul li a {
+  display: block;
+  color: white;
+  text-decoration: none; /*On enlève les puces*/
+  padding: 14px 16px;
+  border-radius: 14px; /*On arrondi les angles*/
+  box-shadow: 12px 15px 0 rgba(0, 0, 0, 0.1);
+  width: 60%;
+}
+
+/*Effet quand on passe la souris sur un lien dans une liste du nav*/
+nav ul li a:hover {
+  background-color: #acabd0;
+  color: #0c0c0c;
+}
+
+
+/*Style pour les formulaires*/
+form:not(table form):not(.cadre form) {
+  width: 30%;
+  height: auto;
+  margin: 0 auto;
+  font-size: 200%;
+  color: black;
+  border: 2px solid black;
+  padding: 20px;
+  background-color: #e7dfd6;
+}
+
+/*Label des formulaires*/
+label {
+  width: 100%;
+  display: block;
+  margin-bottom: 5px;
+}
+
+
+/*Balise des formulaires*/
+select, input:not(table input):not(.cadre input):not(.checkbox input) {
+  width: 100%;
+  padding: 1%;
+  font-size: 100%;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+  margin-bottom: 20px;
+}
+
+/*Bouton pour envoyer le formulaire*/
+input[type="submit"]:not(table input):not(.cadre input) {
+  width: 100%;
+  padding: 10px;
+  color: black;
+  border: 2px solid black;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/*Effet de style quand on passe sur le bouton*/
+input[type="submit"]:hover {
+  background-color: #6A645A;
+}
+
+/*Style pour la carte*/
+#map{
+  height: 34%;
+  width: 100%;
+  margin-right: 35%;
+}
+
+
+/*Message d'erreur géré par js suite au remplissage d'un formulaire*/
+.error {
+  color: red; /*Visible par un code couleur pour l'utilisateur*/
+  font-size: 185%;
+  text-align: center;
+  display: flex; /*On l'affiche au-dessus du formulaire*/
+  align-items: center;
+  justify-content: center;
+}
+
+
+/*Boîte pour afficher l'ensemble des départs et itinéraires*/
+.cadre {
+  border: 1px solid #232121;
+  padding: 10px;
+  margin-bottom: 3%;
+  color: black;
+  font-size: 164%;
+  width: 100%;
+  text-align: center; /*On centre le texte*/
+  margin-left: auto; /*On centre la boîte*/
+  margin-right: auto;
+  border-radius: 25px; /*Angles arrondis pour adoucir la boîte*/
+  box-shadow: 21px 0px 40px black; /*Effet d'ombre pour donner du relier à l boîte*/
+  background-color: #f5ceba;
+}
+
+.cadre p {
+  margin: 5px 0;
+}
+
+.cadre form {
+  margin-top: 2%;
+}
+
+.cadre input{
+  width: 11%;
+  height: 6%;
+  font-size: 104%;
+}
+
+
+ /*Classe pour la checkbox et le texte pour les correspondances*/
+.checkbox {
+  display: flex; /*On veut que ces deux éléments soient alignés sur la même ligne*/
+  align-items: center;
+}
+
+/*Le carré de la checkBox*/
+.checkbox input[type="checkbox"] {
+  margin-right: 10px;
+  margin-top: 0;
+  font-size: 100%;
+  width: 10%;
+  height: 0.7em;
+}
+
+/*Le texte de cette classe */
+.checkbox label {
+  font-size: 90%;
+  margin-top: 0;
+}
+
+/*Boîte qui comprend toutes les informations d'un trajet*/
+.trajet {
+  display: flex; /*On veut aligner sur la même ligne les informations d'un itinéraire*/
+  align-items: center;
+  margin-bottom: 10px;
+  position: relative;
+  margin-bottom: 2%;
+}
+
+/*Ici, h4 correspond aux éléments d'information sur un itinéraire*/
+h4 {
+  color: black;
+}
+
+.horaires, .infos {
+  position: relative;
+}
+
+.horaires::before, .infos::before {
+  content: "";
+  position: absolute;
+  top: -8px;
+  left: -8px;
+  right: -8px;
+  bottom: -8px;
+  z-index: -1; /*On veut être sûre que ce soi afficher au-dessus*/
+  border-radius: 20px;
+  box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.5); /*On fait des effets d'ombre pour donner du relief à la boîte afin qu'elle se démarque */
+}
+
+/*Boîte pour le style des horaires qui se situent à gauche */
+.horaires {
+  width: 100px;
+  text-align: center;
+}
+
+/*Boîte pour les informations telles que les lignes, les trains etc, qui se situe à gauche*/
+.infos {
+  margin-left: 2%;
+  flex-grow: 1;
+  border: 2px solid black;
+  padding-right: 20px;
+  background-color: #f3ba7a;
+  border-radius: 20px;
+  box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.5); /*On fait des effets d'ombre pour donner du relief à la boîte afin qu'elle se démarque */
+}
+
+
+/*Classe pour la page d'accueil afin de mettre le texte à gauche et la map à droite*/
+.container {
+  display: flex; /*On veut aligner les éléments à côté*/
+  align-items: center;
+  justify-content: space-between; /*Ne pas les coller*/
+}
+
+/*Le contenu du texte de la page d'accueil*/
+.content {
+  width: 60%; /*Taille de la place du texte*/
+}
+
+/*Classe pour l'affichage de la carte*/
+.map {
+  width: 39%;
+  margin-bottom: 20%; /*Centrer au milieu*/
+}
